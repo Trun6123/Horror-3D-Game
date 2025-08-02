@@ -1,0 +1,19 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+sysinfo.txt
+*.csproj
+*.unityproj
+*.sln
+*.user
+.vscode/
+.DS_Store
+Thumbs.db
+Assets/GameAsset-Model/
+Assets/metal gates of the USSR/
+Assets/Mini First Person Controller/
+Assets/Firebase/
